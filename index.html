@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>G1660: Amber Monochord</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Amber Monochord <small>G1660</small></h1><div id="hud"></div></header>
+<canvas id="game" width="1000" height="600" aria-label="Monochord strings, bridges and gears"></canvas>
+<section id="info"><p id="goal"></p><ul id="ratios"></ul><p id="msg" role="status"></p></section>
+<nav>
+  <button data-k="a">◀ Move (A)</button><button data-k="d">Move (D) ▶</button>
+  <button data-k="s">Next bridge (S)</button><button data-k=" ">Activate (Space)</button>
+  <button data-k="e">Solvent (E)</button><button data-k="escape">Pause / Resume</button><button data-k="r">Restart level</button>
+</nav>
+<div id="overlay"><div class="card"><h2 id="title"></h2><p id="text"></p><button id="go"></button></div></div>
+<script src="script.js"></script>
+</body>
+</html>
